@@ -1,0 +1,999 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Anamarija Butković — Evolutionary Virologist &amp; Bioinformatician</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'teal-accent': '#1B5E68',
+        'teal-tint': '#EFF6F7',
+        'border-subtle': '#E4E4E7',
+        'light-primary': '#1B5E68',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E6F1F3',
+        'light-on-primary-container': '#124249',
+        'light-secondary': '#52525B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#27272A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAFAFA',
+        'light-on-background': '#18181B',
+        'light-surface': '#FAFAFA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F4F5',
+        'light-surface-container': '#F0F0F2',
+        'light-surface-container-high': '#E4E4E7',
+        'light-on-surface': '#18181B',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4E7',
+        'light-scrim': '#18181B',
+        'dark-primary': '#7EC4CF',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#1B5E68',
+        'dark-on-primary-container': '#E6F1F3',
+        'dark-secondary': '#A1A1AA',
+        'dark-on-secondary': '#18181B',
+        'dark-secondary-container': '#27272A',
+        'dark-on-secondary-container': '#E4E4E7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#111214',
+        'dark-on-background': '#F4F4F5',
+        'dark-surface': '#111214',
+        'dark-surface-container-lowest': '#18181B',
+        'dark-surface-container-low': '#1F2024',
+        'dark-surface-container': '#27272A',
+        'dark-surface-container-high': '#323338',
+        'dark-on-surface': '#F4F4F5',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#27272A',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    dialog::backdrop {
+      background-color: rgba(24, 24, 27, 0.28);
+      backdrop-filter: blur(2px);
+    }
+    dialog[open] {
+      animation: modalFadeIn 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @keyframes modalFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      dialog[open] {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container relative">
+
+  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVmXoYYVO_g6yEu5fljaFJeDPTnIsgejixH6FFDvXlmzUY1D6MDWsnL8JNwjyi5VsiisVdgCDIduUYa7TZbaKjBGsPF0pW6xzg1U5dFsI-XTDWUvhkh5LRJQXFEKtEdXuwC_eiPZsJzaSgdnT04OCskm-YHVj2Kj_mTidq7JyL25bG9xPKvYR2sYZdMmuIRTobauTPQBJS30l_TYEUJ3CUxUvktOhN2cwM5WoZEo5V7Pv_g-UnJgfMg" alt aria-hidden="true" class="fixed inset-0 w-full h-full object-cover opacity-50 pointer-events-none select-none z-0">
+
+  <div class="relative z-10 min-h-[1024px] flex flex-col justify-between px-page-margin py-gutter-lg max-w-5xl mx-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle top-right email / ORCID icon bar -->
+    <header class="flex items-center justify-end gap-gutter-sm">
+      <a href="mailto:anamarija.butkovic@gmail.com" aria-label="Email Dr Anamarija Butković" title="anamarija.butkovic@gmail.com" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm hidden sm:inline">Email</span>
+      </a>
+      <a href="https://orcid.org/0000-0002-1435-0912" target="_blank" rel="noopener noreferrer" aria-label="ORCID Profile" title="ORCID: 0000-0002-1435-0912" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">badge</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">ORCID</span>
+      </a>
+    </header>
+
+    <!-- Centred Hero + 4 Modal Navigation Cards -->
+    <main class="my-auto py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Two-column Hero Card -->
+      <section aria-label="Profile overview" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg md:gap-gutter-xl items-center">
+
+          <!-- Left: 3:4 Portrait Photo -->
+          <div class="md:col-span-4 flex justify-center md:justify-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpSOSHKpy4hdj9dSQTcgQe7oVRqttkGAnM5OI7sZWb251OdzR8P_6E1gz3r8-b0qYJ_Raf-TF-PxsF4WsoVwchNFHSDoLQo7Ua_Aw-QojYWbjAbWjqcAB329hYGaqDReZXtL7UtejVW7y0zRBzxifYq98jMi4HOJSOJ2Zb0pxBLIBx-qc_Q-GL7GUS6nYmSbiUusZLyB2X9oud1xFBQSHiozQqy3SDoPEVzdbsIvt7yAtq7fFYXEn5L76j" alt="Portrait of Dr Anamarija Butković" class="w-48 sm:w-56 md:w-full aspect-[3/4] object-cover object-top rounded-md border border-light-outline-variant bg-light-surface-container-low">
+          </div>
+
+          <!-- Right: Name, Subtitle, Bio, Credential Pills -->
+          <div class="md:col-span-8 flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                Dr Anamarija Butković
+              </h1>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">
+                Evolutionary Virologist &amp; Bioinformatician
+              </p>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Evolutionary virologist and computational biologist combining wet-lab experimental virology, viral genomics, metagenomics, and 3D protein structural modelling to decode host–pathogen coevolution and viral diversity.
+            </p>
+
+            <!-- Compact Credential Pills -->
+            
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4 Clickable Modal Trigger Cards -->
+      <nav aria-label="Primary sections" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+
+        <button type="button" data-modal-target="modal-about" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm w-full">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">About &amp; Research</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change" aria-hidden="true">north_east</span>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Research &amp; technical skills</p>
+        </button>
+
+        <button type="button" data-modal-target="modal-cv" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm w-full">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">Curriculum Vitae</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change" aria-hidden="true">north_east</span>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Experience &amp; awards</p>
+        </button>
+
+        <button type="button" data-modal-target="modal-publications" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm w-full">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change tabular-nums">Publications (27)</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change" aria-hidden="true">north_east</span>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Articles &amp; preprints</p>
+        </button>
+
+        <button type="button" data-modal-target="modal-contact" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm w-full">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">Contact &amp; Links</span>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change" aria-hidden="true">north_east</span>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Email, ORCID &amp; links</p>
+        </button>
+
+      </nav>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="flex flex-wrap items-center justify-between gap-gutter-xs text-light-on-surface-variant pt-gutter-sm">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Dr Anamarija Butković</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">ORCID 0000-0002-1435-0912</span>
+    </footer>
+
+  </div>
+
+  <!-- MODAL 1: About & Research -->
+  <dialog id="modal-about" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-about-title" class="w-[calc(100%-2rem)] max-w-2xl rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl p-0 m-auto">
+    <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h2 id="modal-about-title" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">About &amp; Research</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Research focus &amp; technical skills</p>
+      </div>
+      <button type="button" data-modal-close aria-label="Close About &amp; Research" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="px-gutter-lg py-gutter-lg max-h-[768px] overflow-y-auto flex flex-col gap-gutter-lg" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <section class="flex flex-col gap-gutter-xs">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Research Profile</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Experimental viral evolution, viral metagenomics and discovery, viral taxonomy, Genome-Wide Association Studies (GWAS) of host–virus interactions, and 3D viral protein structural evolution.
+        </p>
+      </section>
+
+      <section class="flex flex-col gap-gutter-md">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Technical &amp; Bioinformatic Skills</h3>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Programming &amp; HPC</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Python</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">R</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Bash/Shell</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Slurm Cluster</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">GitHub</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Genomics &amp; Structural</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Viral assembly</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Metagenomics</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Homology search</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Alignment</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Phylogenetics</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">3D protein structural modelling</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Statistical &amp; Wet-Lab</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">GWAS</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Evolutionary rate modelling</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Population genetics</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Experimental viral evolution</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Biotech plant expression</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Virus-induced gene silencing</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface">Molecular biology</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </dialog>
+
+  <!-- MODAL 2: Curriculum Vitae -->
+  <dialog id="modal-cv" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-cv-title" class="w-[calc(100%-2rem)] max-w-3xl rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl p-0 m-auto">
+    <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h2 id="modal-cv-title" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Curriculum Vitae</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Academic appointments, education, fellowships &amp; editorial service</p>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="Anamarija_Butkovic_CV.pdf" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Full CV (PDF)</span>
+        </a>
+        <button type="button" data-modal-close aria-label="Close Curriculum Vitae" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+      <a href="Anamarija_Butkovic_CV.pdf" target="_blank" rel="noopener noreferrer" class="sm:hidden inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Full CV (PDF)</span>
+      </a>
+
+      <section class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary border-b border-light-outline-variant pb-gutter-xs">Research Experience</h3>
+        <ol class="relative border-l border-light-outline-variant ml-gutter-xs pl-gutter-md flex flex-col gap-gutter-md">
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-primary border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-primary tabular-nums">03/2025–10/2025</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">Postdoctoral Researcher — Institut Pasteur, Paris</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">RNA Viral Immunity, Dr Carla Saleh</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">03/2022–03/2025</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">Postdoctoral Researcher — Institut Pasteur, Paris</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Archaeal Virology, Dr Mart Krupovic</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">11/2021–03/2022</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">Postdoctoral Researcher — I2SysBio, Valencia</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dr Santiago F. Elena</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">01/2021–04/2021</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">EMBO Scientific Exchange Fellow — Institut Pasteur, Paris</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dr Mart Krupovic</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">09/2018–10/2021</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">Doctoral Research Fellow — I2SysBio &amp; IBMCP, Valencia</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dr Santiago F. Elena</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">10/2016–01/2018</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">Research Staff &amp; Erasmus+ — IBMCP, Valencia</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dr J.A. Daròs &amp; Dr S.F. Elena</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary border-b border-light-outline-variant pb-gutter-xs">Education</h3>
+        <ol class="relative border-l border-light-outline-variant ml-gutter-xs pl-gutter-md flex flex-col gap-gutter-sm">
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">2018–2021</span>
+              <div class="sm:col-span-9 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Ph.D. in Biodiversity and Evolutionary Biology — University of Valencia (Spain)</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Advisor: Dr. Santiago F. Elena · Sobresaliente Cum Laude · Viral evolution, experimental adaptation, and host genetic determinants of infection outcomes.</span>
+              </div>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">2014–2017</span>
+              <span data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-surface">M.S. in Molecular Biology — University of Zagreb (Croatia)</span>
+            </div>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-light-surface-container-high border-2 border-light-surface-container-lowest" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-xs sm:gap-gutter-md items-baseline">
+              <span data-design-text-token="label-sm" class="sm:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">2011–2014</span>
+              <span data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-surface">B.S. in Biology — University of Zagreb (Croatia)</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <section class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary border-b border-light-outline-variant pb-gutter-xs">Research Grants, Fellowships &amp; Awards</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface font-body">
+            <li>• France Canada Research Fund Grant (01/2025–03/2025) — Collaborative exchange with University of Toronto</li>
+            <li>• Fondation pour la Recherche Médicale (FRM) Postdoctoral Fellowship (03/2022–03/2025) — Institut Pasteur, Paris</li>
+            <li>• Pasteur-Roux-Cantarini Postdoctoral Fellowship (2022, declined due to FRM incompatibility)</li>
+            <li>• Santiago Grisolía Doctoral Fellowship (07/2018–10/2021) — Generalitat Valenciana, Spain</li>
+            <li>• EMBO Short-Term Scientific Exchange Fellowship (01/2021–04/2021, Grant STF-8686)</li>
+            <li>• Wellcome Genome Campus Bursary Award (2020) — 3rd Evolutionary Systems Biology Meeting</li>
+            <li>• AAAS / Science Program for Excellence in Science Membership (2019)</li>
+            <li>• European Commission Erasmus+ Internship Fellowship (10/2016–02/2017) — IBMCP, Valencia</li>
+            <li>• Rector&#39;s Award (2011–2014) — University of Zagreb, scientific outreach excellence</li>
+          </ul>
+        </section>
+
+        <section class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary border-b border-light-outline-variant pb-gutter-xs">Editorial Roles &amp; Peer Review</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface font-body">
+            <li>• Editorial Board &amp; Reviewer: <span class="italic">npj Viruses</span>; Editor &amp; Reviewer: <span class="italic">PLOS Pathogens</span></li>
+            <li>• Taxonomy: Member, ICTV Study Group for Flaviviruses</li>
+            <li>• Grant Reviewer: UK Research and Innovation (UKRI, 2024)</li>
+            <li>• Peer Reviewer: <span class="italic">Virus Evolution, Microbiology Spectrum, Computational and Structural Biotechnology Journal, Scientific Reports, Journal of Plant Disease and Protection, Molecular Biology and Evolution</span></li>
+            <li>• Seminar Organizer: Weekly Pathogens Seminars, I2SysBio (2020–2021)</li>
+            <li>• Memberships: AAAS, ESEB, SEV, HMD, SMBE, EVBC</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL 3: Publications -->
+  <dialog id="modal-publications" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-publications-title" class="w-[calc(100%-2rem)] max-w-3xl rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl p-0 m-auto">
+    <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h2 id="modal-publications-title" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Publications</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">
+          27 publications (23 peer-reviewed / in press, 4 preprints) · Complete list
+        </p>
+      </div>
+      <button type="button" data-modal-close aria-label="Close Publications" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant bg-light-surface flex flex-wrap items-center gap-gutter-sm">
+      <button type="button" data-pub-filter="all" aria-pressed="true" class="pub-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">All (27)</span>
+      </button>
+      <button type="button" data-pub-filter="first" aria-pressed="false" class="pub-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">First / Corresponding</span>
+      </button>
+      <button type="button" data-pub-filter="preprint" aria-pressed="false" class="pub-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Preprints</span>
+      </button>
+    </div>
+
+    <div class="px-gutter-lg py-gutter-md max-h-[614px] overflow-y-auto" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+      <ol id="publication-list" class="flex flex-col divide-y divide-light-outline-variant">
+
+        <li class="pub-item py-gutter-md first:pt-0 flex flex-col gap-gutter-xs" data-tags="first preprint">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">Preprint</span>
+          </div>
+          <a href="https://doi.org/10.64898/2026.11.11.765870" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">1.</span> Butković A, Blanc H, Castelló-Sanjuán M, Saleh MC, González R (2026). <span class="font-medium">Evolutionary dynamics of RNA viruses during persistent infection in Drosophila melanogaster.</span> <span class="italic text-light-on-surface-variant">bioRxiv</span>.
+          </a>
+          <a href="https://doi.org/10.64898/2026.11.11.765870" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.64898/2026.11.11.765870</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="preprint">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">Preprint</span>
+          </div>
+          <a href="https://doi.org/10.64898/2026.10.31.763142" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">2.</span> González R, Castelló-Sanjuán M, Butković A, Blanc H, Belavilas-Trovas A, Nigg J, Saleh MC (2026). <span class="font-medium">Parasitism to mutualism shift during a viral infection in Drosophila under thermal stress.</span> <span class="italic text-light-on-surface-variant">bioRxiv</span>.
+          </a>
+          <a href="https://doi.org/10.64898/2026.10.31.763142" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.64898/2026.10.31.763142</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="preprint">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">Preprint</span>
+          </div>
+          <a href="https://doi.org/10.64898/2026.10.21.760428" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">3.</span> Simmonds P, Beer M, Bejerman N, Bukh J, Butković A, Colmant A, Debat H, Drexler JF, Kapoor A, Kuhn JH, Lohmann V, Smith DB, Stapleton JT, Vasilakis N (2026). <span class="font-medium">Systematic genome analysis enables long-overdue taxonomic reorganization of genus Orthoflavivirus; potential assignment of over 50 new species.</span> <span class="italic text-light-on-surface-variant">bioRxiv</span>.
+          </a>
+          <a href="https://doi.org/10.64898/2026.10.21.760428" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.64898/2026.10.21.760428</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1099/jgv.0.002113" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">4.</span> Varsani A, Abd-Alla AMM, Arnberg N, et al., Butković A (2025). <span class="font-medium">Summary of taxonomy changes ratified by the International Committee on Taxonomy of Viruses (ICTV) from the Animal DNA Viruses and Retroviruses Subcommittee, 2025.</span> <span class="italic text-light-on-surface-variant">Journal of General Virology</span>, 106, 7, 002113.
+          </a>
+          <a href="https://doi.org/10.1099/jgv.0.002113" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1099/jgv.0.002113</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Co-last &amp; Corresponding</span>
+          </div>
+          <a href="https://doi.org/10.1101/2025.09.05.674492v2" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">5.</span> Koh C, et al., Butković A &amp; Saleh C (2026). <span class="font-medium">Spatiotemporal factors shape mosquito virus diversity and virome composition in a host and virus-dependent manner.</span> <span class="italic text-light-on-surface-variant">Nature Communications (in press) / bioRxiv</span>.
+          </a>
+          <a href="https://doi.org/10.1101/2025.09.05.674492v2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1101/2025.09.05.674492v2</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1038/s41564-025-02134-0" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">6.</span> Simmonds P, Butković A, et al. (2025). <span class="font-medium">Taxonomic expansion and reorganization of Flaviviridae.</span> <span class="italic text-light-on-surface-variant">Nature Microbiology</span>, 10, 3026–3037.
+          </a>
+          <a href="https://doi.org/10.1038/s41564-025-02134-0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1038/s41564-025-02134-0</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1128/mbio.03200-24" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">7.</span> Mutz P, Camargo AP, Sahakyan H, Neri U, Butković A, Wolf YI, Krupovic M, Dolja VV, Koonin EV (2024). <span class="font-medium">The protein structurome of Orthornavirae and its dark matter.</span> <span class="italic text-light-on-surface-variant">mBio</span>, 16, 2, e0320024.
+          </a>
+          <a href="https://doi.org/10.1128/mbio.03200-24" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1128/mbio.03200-24</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1126/sciadv.ado2631" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">8.</span> Johnstone BA, Hardy JM, Ha J, Butković A, Koszalka P, Accurso C, Venugopal H, de Marco A, Krupovic M, Coulibaly F (2024). <span class="font-medium">The nucleocapsid architecture and structural atlas of the prototype baculovirus define the hallmarks of a new viral realm.</span> <span class="italic text-light-on-surface-variant">Science Advances</span>, 10, 21.
+          </a>
+          <a href="https://doi.org/10.1126/sciadv.ado2631" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1126/sciadv.ado2631</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.3389/fviro.2024.1371958" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">9.</span> Charon J, Olendraite I, Forgia M, Chuin Chong L, Hillary LS, Roux S, ... Butković A, et al. (2024). <span class="font-medium">Consensus statement from the first RdRp Summit: advancing RNA virus discovery at scale across communities.</span> <span class="italic text-light-on-surface-variant">Frontiers in Virology</span>, 4.
+          </a>
+          <a href="https://doi.org/10.3389/fviro.2024.1371958" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.3389/fviro.2024.1371958</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Co-first &amp; Corresponding</span>
+          </div>
+          <a href="https://doi.org/10.1128/msystems.00124-24" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">10.</span> Alfonso P, Butković A, Fernandez R, Riesgo A, Elena SF (2023). <span class="font-medium">Unveiling the Hidden Viromes Across the Animal Tree of Life: Insights from a Taxonomic Classification Pipeline Applied to Invertebrates of 31 Metazoan Phyla.</span> <span class="italic text-light-on-surface-variant">mSystems</span>, 16, 9, e0012424.
+          </a>
+          <a href="https://doi.org/10.1128/msystems.00124-24" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1128/msystems.00124-24</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.1371/journal.pbio.3002157" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">11.</span> Butković A, Dolja VV, Koonin EV, Krupovic M (2023). <span class="font-medium">Plant virus movement proteins originated from jelly-roll capsid proteins.</span> <span class="italic text-light-on-surface-variant">PLOS Biology</span>, 21, 6, e3002157.
+          </a>
+          <a href="https://doi.org/10.1371/journal.pbio.3002157" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1371/journal.pbio.3002157</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.1093/ve/vead035" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">12.</span> Butković A, Kraberger S, Smeele Z, Martin DP, Schmidlin K, Fontenele RS, Shero MR, Beltran RS, Kirkham AL, Aleamotu&#39;a M, Burns JM, Koonin EV, Varsani A, Krupovic M (2023). <span class="font-medium">Evolution of anelloviruses from a circovirus-like ancestor through gradual augmentation of the jelly-roll capsid protein.</span> <span class="italic text-light-on-surface-variant">Virus Evolution</span>, 9, 1, vead035.
+          </a>
+          <a href="https://doi.org/10.1093/ve/vead035" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/ve/vead035</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.7554/eLife.89749" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">13.</span> Butković A, Ellis TJ, González R, Jaegle B, Nordborg M, Elena SF (2023). <span class="font-medium">Genetic basis of Arabidopsis thaliana responses to infection by naïve and adapted isolates of turnip mosaic virus.</span> <span class="italic text-light-on-surface-variant">eLife</span>, 2, RP89749.
+          </a>
+          <a href="https://doi.org/10.7554/eLife.89749" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.7554/eLife.89749</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First &amp; Corresponding</span>
+          </div>
+          <a href="https://doi.org/10.3389/fsysb.2022.1005758" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">14.</span> Butković A, Elena SF (2022). <span class="font-medium">Genome-wide association studies of viral infections—A short guide to a successful experimental and statistical analysis.</span> <span class="italic text-light-on-surface-variant">Frontiers in Systems Biology</span>, 2, 1005758.
+          </a>
+          <a href="https://doi.org/10.3389/fsysb.2022.1005758" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.3389/fsysb.2022.1005758</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1093/ve/veac059" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">15.</span> Navarro R, Ambrós S, Butković A, Carrasco JL, González R, Martínez F, et al. (2022). <span class="font-medium">Defects in plant immunity modulate the rates and patterns of RNA virus evolution.</span> <span class="italic text-light-on-surface-variant">Virus Evolution</span>, 8, 2, veac059.
+          </a>
+          <a href="https://doi.org/10.1093/ve/veac059" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/ve/veac059</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First &amp; Corresponding</span>
+          </div>
+          <a href="https://doi.org/10.3389/fviro.2022.994057" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">16.</span> Butković A, González R (2022). <span class="font-medium">A brief view of factors that affect plant virus evolution.</span> <span class="italic text-light-on-surface-variant">Frontiers in Virology</span>, 2, 994057.
+          </a>
+          <a href="https://doi.org/10.3389/fviro.2022.994057" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.3389/fviro.2022.994057</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.3389/fbioe.2022.877363" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">17.</span> Martí M, Merwaiss F, Butković A, Daròs JA (2022). <span class="font-medium">Production of Potyvirus-Derived Nanoparticles Decorated with a Nanobody in Biofactory Plants.</span> <span class="italic text-light-on-surface-variant">Frontiers in Bioengineering and Biotechnology</span>, 10, 877363.
+          </a>
+          <a href="https://doi.org/10.3389/fbioe.2022.877363" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.3389/fbioe.2022.877363</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="preprint">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">Preprint</span>
+          </div>
+          <a href="https://doi.org/10.21203/rs.3.rs-222617/v1" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">18.</span> Houhou F, Aragonés V, Butković A, Sáez C, Picó B, López C, Daròs JA (2021). <span class="font-medium">A virus-induced gene-silencing vector based on a mild isolate of Watermelon mosaic virus for reverse genetic analyses in cucurbits.</span> <span class="italic text-light-on-surface-variant">Research Square</span>.
+          </a>
+          <a href="https://doi.org/10.21203/rs.3.rs-222617/v1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.21203/rs.3.rs-222617/v1</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.1093/ve/veab063" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">19.</span> Butković A, González R, Selda Rivarez MP, Elena SF (2021). <span class="font-medium">A genome-wide association study identifies Arabidopsis thaliana genes that contribute to differences in the outcome of infection with two Turnip mosaic potyvirus strains that differ in their evolutionary history and degree of host specialization.</span> <span class="italic text-light-on-surface-variant">Virus Evolution</span>, 7, veab063.
+          </a>
+          <a href="https://doi.org/10.1093/ve/veab063" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/ve/veab063</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1073/pnas.2020990118" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">20.</span> González R, Butković A, Escaray F, Martínez-Latorre J, Melero Í, Pèrez-Parets E, Gómez-Cadenas A, Carrasco P, Elena SF (2021). <span class="font-medium">Plant virus evolution under strong drought conditions results in a transition from parasitism to mutualism.</span> <span class="italic text-light-on-surface-variant">PNAS</span>, 118, 6, e2020990118.
+          </a>
+          <a href="https://doi.org/10.1073/pnas.2020990118" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1073/pnas.2020990118</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.1007/s00705-020-04902-1" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">21.</span> Butković A, González R, Elena SF (2021). <span class="font-medium">Revisiting Orthotospovirus phylogeny using full-genome data and testing the contribution of selection, recombination and segments reassortment in the origin of new species.</span> <span class="italic text-light-on-surface-variant">Archives of Virology</span>, 166, 491–499.
+          </a>
+          <a href="https://doi.org/10.1007/s00705-020-04902-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1007/s00705-020-04902-1</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Co-first Author</span>
+          </div>
+          <a href="https://doi.org/10.1038/s41598-020-74723-4" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">22.</span> González R, Butković A, Selda Rivarez MP, Elena SF (2020). <span class="font-medium">Natural variation in Arabidopsis thaliana rosette area unveils new genes involved in plant development.</span> <span class="italic text-light-on-surface-variant">Scientific Reports</span>, 10, 17600.
+          </a>
+          <a href="https://doi.org/10.1038/s41598-020-74723-4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1038/s41598-020-74723-4</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Co-first Author</span>
+          </div>
+          <a href="https://doi.org/10.1016/bs.aivir.2020.01.003" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">23.</span> González R, Butković A, Elena SF (2020). <span class="font-medium">From foes to friends: viral infections expand the limits of host&#39;s phenotypic plasticity.</span> <span class="italic text-light-on-surface-variant">Advances in Virus Research</span>, 106, 85–121.
+          </a>
+          <a href="https://doi.org/10.1016/bs.aivir.2020.01.003" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1016/bs.aivir.2020.01.003</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags="first">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">First Author</span>
+          </div>
+          <a href="https://doi.org/10.1093/ve/veaa041" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">24.</span> Butković A, González R, Cobo I, Elena SF (2020). <span class="font-medium">Adaptation of turnip mosaic potyvirus to a specific niche reduces its genetic and environmental robustness.</span> <span class="italic text-light-on-surface-variant">Virus Evolution</span>, 6, 2, veaa041.
+          </a>
+          <a href="https://doi.org/10.1093/ve/veaa041" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/ve/veaa041</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1093/ve/vez024" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">25.</span> González R, Butković A, Elena SF (2019). <span class="font-medium">Role of host genetic diversity for susceptibility-to-infection in the evolution of virulence of a plant virus.</span> <span class="italic text-light-on-surface-variant">Virus Evolution</span>, 5, 2, vez024.
+          </a>
+          <a href="https://doi.org/10.1093/ve/vez024" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/ve/vez024</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1007/s10658-019-01801-3" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">26.</span> Škorić D, Černi S, Jezernik K, Butković A (2019). <span class="font-medium">Molecular characterization of Coleus blumei viroids 1 and 3 in Plectranthus scutellarioides in Croatia.</span> <span class="italic text-light-on-surface-variant">European Journal of Plant Pathology</span>, 155, 731–742.
+          </a>
+          <a href="https://doi.org/10.1007/s10658-019-01801-3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1007/s10658-019-01801-3</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li class="pub-item py-gutter-md last:pb-0 flex flex-col gap-gutter-xs" data-tags>
+          <a href="https://doi.org/10.1093/gbe/evy141" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span class="font-semibold">27.</span> Ambrós S, de la Iglesia F, Rosario SM, Butković A, Elena SF (2018). <span class="font-medium">Engineered functional redundancy relaxes selective constraints upon endogenous genes in viral RNA genomes.</span> <span class="italic text-light-on-surface-variant">Genome Biology and Evolution</span>, 10, 1823–1836.
+          </a>
+          <a href="https://doi.org/10.1093/gbe/evy141" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline w-fit tabular-nums">
+            <span>DOI: 10.1093/gbe/evy141</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+      </ol>
+    </div>
+
+    <footer class="flex flex-wrap items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface">
+      <a href="https://orcid.org/0000-0002-1435-0912" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 transition-colors duration-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">View Full Publication List on ORCID</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+      </a>
+      <a href="https://scholar.google.com/citations?user=WiEaAiAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Google Scholar</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <!-- MODAL 4: Contact & Links -->
+  <dialog id="modal-contact" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-contact-title" class="w-[calc(100%-2rem)] max-w-lg rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl p-0 m-auto">
+    <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h2 id="modal-contact-title" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Contact &amp; Links</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Direct academic correspondence &amp; scholarly profiles</p>
+      </div>
+      <button type="button" data-modal-close aria-label="Close Contact &amp; Links" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="px-gutter-lg py-gutter-lg max-h-[768px] overflow-y-auto" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <ul class="flex flex-col gap-gutter-sm">
+        <li>
+          <a href="mailto:anamarija.butkovic@gmail.com" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">mail</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Email</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary">anamarija.butkovic@gmail.com</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_outward</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://orcid.org/0000-0002-1435-0912" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">badge</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ORCID</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary tabular-nums">0000-0002-1435-0912</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.scopus.com/authid/detail.uri?authorId=57203436967" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">analytics</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Scopus ID</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary tabular-nums">57203436967</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://scholar.google.com/citations?user=WiEaAiAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">school</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Google Scholar</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary">View Citation Profile</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/anamarija-butkovi%C4%87-3380102b4/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">work</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">LinkedIn</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary">Anamarija Butković</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.com/anabut123" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant hover:border-light-primary group transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">code</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">GitHub</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-light-primary">github.com/anabut123</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">open_in_new</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      // Modal open triggers
+      var triggers = document.querySelectorAll('[data-modal-target]');
+      triggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var targetId = trigger.getAttribute('data-modal-target');
+          var dialog = document.getElementById(targetId);
+          if (dialog && typeof dialog.showModal === 'function') {
+            dialog.showModal();
+          }
+        });
+      });
+
+      // Modal close buttons & click-outside-to-close
+      var dialogs = document.querySelectorAll('dialog');
+      dialogs.forEach(function (dialog) {
+        var closeBtn = dialog.querySelector('[data-modal-close]');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            dialog.close();
+          });
+        }
+        dialog.addEventListener('click', function (event) {
+          if (event.target === dialog) {
+            dialog.close();
+          }
+        });
+      });
+
+      // Publications filter pills
+      var filterBtns = document.querySelectorAll('[data-pub-filter]');
+      var pubItems = document.querySelectorAll('.pub-item');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-pub-filter');
+
+          filterBtns.forEach(function (b) {
+            var isActive = b === btn;
+            b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              b.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border-light-outline-variant');
+              b.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+              b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border-light-outline-variant');
+            }
+          });
+
+          pubItems.forEach(function (item) {
+            var tags = item.getAttribute('data-tags') || '';
+            if (filter === 'all' || tags.split(' ').indexOf(filter) !== -1) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Open Curriculum Vitae modal popup state on load
+      var cvDialog = document.getElementById('modal-cv');
+      if (cvDialog && typeof cvDialog.showModal === 'function') {
+        cvDialog.showModal();
+      }
+    })();
+  </script>
+
+
+
+</body></html>
